@@ -1,0 +1,15 @@
+System.out.print("input score");
+
+        float f = negro.nextFloat();
+
+        if (f==10000){
+            f=f*202;
+            System.out.println("That's your fucking bonus, good job bruh: "+f);
+        }
+        else if (f>10000){
+            f=f-2400;
+            System.out.println("U too rich, heres some taxes u: "+f);
+        }
+        else {
+            f=f+21;
+            System.out.println("u broke ahh boy here's some money: "+f);
